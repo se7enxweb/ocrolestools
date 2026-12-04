@@ -1,6 +1,6 @@
 {
-    "name": "opencontent/ocrolestools-ls",
-    "description": "OpenContent Role Tools",
+    "name": "se7enxweb/ocrolestools",
+    "description": "Exports and imports Exponential roles and their policies.",
     "type": "exponential-extension",
     "authors": [        
         {
